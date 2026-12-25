@@ -1,0 +1,6 @@
+# dsh-scroll-tune bundle patch: inserts its own loader row so the web profile
+# picks the package up as a client plugin. Install with
+# `dsh plugin --profile <name> add <path-or-git-url>`.
+- insert:
+    - id: dsh-scroll-tune
+      name: 'dsh-scroll-tune'

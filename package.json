@@ -1,0 +1,48 @@
+{
+  "name": "dsh-scroll-tune",
+  "version": "1.0.0",
+  "description": "Precise, tunable wheel scrolling for the DeepSeek Harness web/desktop chat transcript.",
+  "license": "MIT",
+  "author": "dsh-scroll-tune contributors",
+  "private": false,
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/survive202001-lab/dsh-scroll-tune.git"
+  },
+  "homepage": "https://github.com/survive202001-lab/dsh-scroll-tune#readme",
+  "bugs": {
+    "url": "https://github.com/survive202001-lab/dsh-scroll-tune/issues"
+  },
+  "keywords": [
+    "deepseek-harness",
+    "dsh-plugin",
+    "scroll",
+    "wheel",
+    "ui"
+  ],
+  "type": "module",
+  "main": "lib/index.js",
+  "exports": {
+    ".": "./lib/index.js",
+    "./client": "./lib/client.js",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "README.md",
+    "LICENSE",
+    "CHANGELOG.md"
+  ],
+  "scripts": {
+    "test": "node verify.mjs"
+  },
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    },
+    "client": {
+      "platform": "web"
+    }
+  }
+}
